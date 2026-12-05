@@ -174,6 +174,7 @@ Artificial Intelligence & Machine Learning
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/adiincode/dsainjavacollege/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/adiincode/dsainjavacollege/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3498-reverse-degree-of-a-string](https://github.com/adiincode/dsainjavacollege/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/adiincode/dsainjavacollege/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/adiincode/dsainjavacollege/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
@@ -353,6 +354,7 @@ Artificial Intelligence & Machine Learning
 | [0258-add-digits](https://github.com/adiincode/dsainjavacollege/tree/master/0258-add-digits) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/adiincode/dsainjavacollege/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/adiincode/dsainjavacollege/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/adiincode/dsainjavacollege/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3701-compute-alternating-sum](https://github.com/adiincode/dsainjavacollege/tree/master/3701-compute-alternating-sum) |
 ## Trie
 |  |
@@ -374,6 +376,7 @@ Artificial Intelligence & Machine Learning
 | [1096-brace-expansion-ii](https://github.com/adiincode/dsainjavacollege/tree/master/1096-brace-expansion-ii) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/adiincode/dsainjavacollege/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adiincode/dsainjavacollege/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/adiincode/dsainjavacollege/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Breadth-First Search
 |  |
 | ------- |
