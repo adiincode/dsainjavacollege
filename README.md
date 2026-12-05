@@ -174,6 +174,7 @@ Artificial Intelligence & Machine Learning
 | [2243-calculate-digit-sum-of-a-string](https://github.com/adiincode/dsainjavacollege/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/adiincode/dsainjavacollege/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/adiincode/dsainjavacollege/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3271-hash-divided-string](https://github.com/adiincode/dsainjavacollege/tree/master/3271-hash-divided-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/adiincode/dsainjavacollege/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adiincode/dsainjavacollege/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/adiincode/dsainjavacollege/tree/master/3884-first-matching-character-from-both-ends) |
@@ -355,6 +356,7 @@ Artificial Intelligence & Machine Learning
 | ------- |
 | [0258-add-digits](https://github.com/adiincode/dsainjavacollege/tree/master/0258-add-digits) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/adiincode/dsainjavacollege/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3271-hash-divided-string](https://github.com/adiincode/dsainjavacollege/tree/master/3271-hash-divided-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/adiincode/dsainjavacollege/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adiincode/dsainjavacollege/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3701-compute-alternating-sum](https://github.com/adiincode/dsainjavacollege/tree/master/3701-compute-alternating-sum) |
