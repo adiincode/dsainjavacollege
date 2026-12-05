@@ -167,6 +167,7 @@ Artificial Intelligence & Machine Learning
 | [0937-reorder-data-in-log-files](https://github.com/adiincode/dsainjavacollege/tree/master/0937-reorder-data-in-log-files) |
 | [1096-brace-expansion-ii](https://github.com/adiincode/dsainjavacollege/tree/master/1096-brace-expansion-ii) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/adiincode/dsainjavacollege/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1447-simplified-fractions](https://github.com/adiincode/dsainjavacollege/tree/master/1447-simplified-fractions) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/adiincode/dsainjavacollege/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adiincode/dsainjavacollege/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/adiincode/dsainjavacollege/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -226,6 +227,7 @@ Artificial Intelligence & Machine Learning
 | [0258-add-digits](https://github.com/adiincode/dsainjavacollege/tree/master/0258-add-digits) |
 | [0556-next-greater-element-iii](https://github.com/adiincode/dsainjavacollege/tree/master/0556-next-greater-element-iii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/adiincode/dsainjavacollege/tree/master/1401-circle-and-rectangle-overlapping) |
+| [1447-simplified-fractions](https://github.com/adiincode/dsainjavacollege/tree/master/1447-simplified-fractions) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/adiincode/dsainjavacollege/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/adiincode/dsainjavacollege/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/adiincode/dsainjavacollege/tree/master/2348-number-of-zero-filled-subarrays) |
@@ -407,4 +409,13 @@ Artificial Intelligence & Machine Learning
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/adiincode/dsainjavacollege/tree/master/0258-add-digits) |
+| [1447-simplified-fractions](https://github.com/adiincode/dsainjavacollege/tree/master/1447-simplified-fractions) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1447-simplified-fractions](https://github.com/adiincode/dsainjavacollege/tree/master/1447-simplified-fractions) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1447-simplified-fractions](https://github.com/adiincode/dsainjavacollege/tree/master/1447-simplified-fractions) |
 <!---LeetCode Topics End-->
