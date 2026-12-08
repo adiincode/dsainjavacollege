@@ -98,6 +98,7 @@ Artificial Intelligence & Machine Learning
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/adiincode/dsainjavacollege/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/adiincode/dsainjavacollege/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/adiincode/dsainjavacollege/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
+| [2256-minimum-average-difference](https://github.com/adiincode/dsainjavacollege/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/adiincode/dsainjavacollege/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/adiincode/dsainjavacollege/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2547-minimum-cost-to-split-an-array](https://github.com/adiincode/dsainjavacollege/tree/master/2547-minimum-cost-to-split-an-array) |
@@ -308,6 +309,7 @@ Artificial Intelligence & Machine Learning
 | [0713-subarray-product-less-than-k](https://github.com/adiincode/dsainjavacollege/tree/master/0713-subarray-product-less-than-k) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/adiincode/dsainjavacollege/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/adiincode/dsainjavacollege/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2256-minimum-average-difference](https://github.com/adiincode/dsainjavacollege/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/adiincode/dsainjavacollege/tree/master/3364-minimum-positive-sum-subarray) |
 ## Memoization
 |  |
