@@ -90,6 +90,7 @@ Artificial Intelligence & Machine Learning
 | [0496-next-greater-element-i](https://github.com/adiincode/dsainjavacollege/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/adiincode/dsainjavacollege/tree/master/0503-next-greater-element-ii) |
 | [0713-subarray-product-less-than-k](https://github.com/adiincode/dsainjavacollege/tree/master/0713-subarray-product-less-than-k) |
+| [0805-split-array-with-same-average](https://github.com/adiincode/dsainjavacollege/tree/master/0805-split-array-with-same-average) |
 | [0835-image-overlap](https://github.com/adiincode/dsainjavacollege/tree/master/0835-image-overlap) |
 | [0937-reorder-data-in-log-files](https://github.com/adiincode/dsainjavacollege/tree/master/0937-reorder-data-in-log-files) |
 | [0977-squares-of-a-sorted-array](https://github.com/adiincode/dsainjavacollege/tree/master/0977-squares-of-a-sorted-array) |
@@ -230,6 +231,7 @@ Artificial Intelligence & Machine Learning
 | [0241-different-ways-to-add-parentheses](https://github.com/adiincode/dsainjavacollege/tree/master/0241-different-ways-to-add-parentheses) |
 | [0258-add-digits](https://github.com/adiincode/dsainjavacollege/tree/master/0258-add-digits) |
 | [0556-next-greater-element-iii](https://github.com/adiincode/dsainjavacollege/tree/master/0556-next-greater-element-iii) |
+| [0805-split-array-with-same-average](https://github.com/adiincode/dsainjavacollege/tree/master/0805-split-array-with-same-average) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/adiincode/dsainjavacollege/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1447-simplified-fractions](https://github.com/adiincode/dsainjavacollege/tree/master/1447-simplified-fractions) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/adiincode/dsainjavacollege/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -258,6 +260,7 @@ Artificial Intelligence & Machine Learning
 | [0128-longest-consecutive-sequence](https://github.com/adiincode/dsainjavacollege/tree/master/0128-longest-consecutive-sequence) |
 | [0496-next-greater-element-i](https://github.com/adiincode/dsainjavacollege/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/adiincode/dsainjavacollege/tree/master/0567-permutation-in-string) |
+| [0805-split-array-with-same-average](https://github.com/adiincode/dsainjavacollege/tree/master/0805-split-array-with-same-average) |
 | [1096-brace-expansion-ii](https://github.com/adiincode/dsainjavacollege/tree/master/1096-brace-expansion-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/adiincode/dsainjavacollege/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/adiincode/dsainjavacollege/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -280,6 +283,7 @@ Artificial Intelligence & Machine Learning
 | [0091-decode-ways](https://github.com/adiincode/dsainjavacollege/tree/master/0091-decode-ways) |
 | [0241-different-ways-to-add-parentheses](https://github.com/adiincode/dsainjavacollege/tree/master/0241-different-ways-to-add-parentheses) |
 | [0639-decode-ways-ii](https://github.com/adiincode/dsainjavacollege/tree/master/0639-decode-ways-ii) |
+| [0805-split-array-with-same-average](https://github.com/adiincode/dsainjavacollege/tree/master/0805-split-array-with-same-average) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/adiincode/dsainjavacollege/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/adiincode/dsainjavacollege/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/adiincode/dsainjavacollege/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -425,4 +429,16 @@ Artificial Intelligence & Machine Learning
 |  |
 | ------- |
 | [1447-simplified-fractions](https://github.com/adiincode/dsainjavacollege/tree/master/1447-simplified-fractions) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0805-split-array-with-same-average](https://github.com/adiincode/dsainjavacollege/tree/master/0805-split-array-with-same-average) |
+## Meet in the Middle
+|  |
+| ------- |
+| [0805-split-array-with-same-average](https://github.com/adiincode/dsainjavacollege/tree/master/0805-split-array-with-same-average) |
+## Bitmask
+|  |
+| ------- |
+| [0805-split-array-with-same-average](https://github.com/adiincode/dsainjavacollege/tree/master/0805-split-array-with-same-average) |
 <!---LeetCode Topics End-->
