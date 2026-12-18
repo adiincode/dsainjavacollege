@@ -108,6 +108,7 @@ Artificial Intelligence & Machine Learning
 | [3364-minimum-positive-sum-subarray](https://github.com/adiincode/dsainjavacollege/tree/master/3364-minimum-positive-sum-subarray) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/adiincode/dsainjavacollege/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3483-unique-3-digit-even-numbers](https://github.com/adiincode/dsainjavacollege/tree/master/3483-unique-3-digit-even-numbers) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adiincode/dsainjavacollege/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/adiincode/dsainjavacollege/tree/master/3524-find-x-value-of-array-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/adiincode/dsainjavacollege/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3701-compute-alternating-sum](https://github.com/adiincode/dsainjavacollege/tree/master/3701-compute-alternating-sum) |
@@ -294,6 +295,7 @@ Artificial Intelligence & Machine Learning
 | [2547-minimum-cost-to-split-an-array](https://github.com/adiincode/dsainjavacollege/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/adiincode/dsainjavacollege/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/adiincode/dsainjavacollege/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adiincode/dsainjavacollege/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/adiincode/dsainjavacollege/tree/master/3524-find-x-value-of-array-i) |
 ## Counting Sort
 |  |
@@ -317,6 +319,7 @@ Artificial Intelligence & Machine Learning
 | [2256-minimum-average-difference](https://github.com/adiincode/dsainjavacollege/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/adiincode/dsainjavacollege/tree/master/2270-number-of-ways-to-split-array) |
 | [3364-minimum-positive-sum-subarray](https://github.com/adiincode/dsainjavacollege/tree/master/3364-minimum-positive-sum-subarray) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adiincode/dsainjavacollege/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Memoization
 |  |
 | ------- |
@@ -443,4 +446,8 @@ Artificial Intelligence & Machine Learning
 |  |
 | ------- |
 | [0805-split-array-with-same-average](https://github.com/adiincode/dsainjavacollege/tree/master/0805-split-array-with-same-average) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adiincode/dsainjavacollege/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
